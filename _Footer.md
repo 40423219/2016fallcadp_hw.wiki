@@ -1,4 +1,4 @@
-w1 程式碼複習
+# w1 程式碼複習
 git clone
 git checkout gh-pages
 git add -A
