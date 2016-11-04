@@ -21,6 +21,10 @@ git pull origin gh-pages
 
 git submodule update --init --recursive
 
+git submodule add -b gh-pages 個人倉儲網址
+
+更新組員資料 git pull origin gh-pages
+
 ------------------------------------------------------------------
 
 git remote add  (可用於多倉儲的遠端同步)
