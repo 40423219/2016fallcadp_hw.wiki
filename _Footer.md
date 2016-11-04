@@ -1,4 +1,4 @@
-# w1 程式碼複習
+# 程式碼匯集
 git clone
 
 git checkout gh-pages
@@ -16,3 +16,7 @@ git push origin gh-pages
 若衝突
 
 git pull origin gh-pages
+
+--------> 
+
+git remote add 
