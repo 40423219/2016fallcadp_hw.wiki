@@ -17,6 +17,12 @@ git push origin gh-pages
 
 git pull origin gh-pages
 
---------> 
+------------------------------------------------------------------
 
-git remote add 
+git submodule update --init --recursive
+
+------------------------------------------------------------------
+
+git remote add  (可用於多倉儲的遠端同步)
+
+
