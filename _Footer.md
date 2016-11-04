@@ -1,6 +1,8 @@
 # w1 程式碼複習
 git clone
+
 git checkout gh-pages
+
 git add -A
 git commit -m "更新版本名稱"
 git config --global user.email"404...."
