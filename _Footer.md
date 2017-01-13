@@ -1,5 +1,5 @@
 # 程式碼匯集
-git clone
+git clone [倉儲網址] 欲匯入資料夾名稱
 
 git checkout gh-pages
 
